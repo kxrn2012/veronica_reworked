@@ -90,14 +90,14 @@ PCSX2 설치와 패드 연결, 한글판 만들기, 새 버전 업데이트까�
 
 - Windows 10 or later (64-bit)
 - Game ISO: Japanese Biohazard Code: Veronica Kanzenban (SLPM-65022) or North American Resident Evil Code: Veronica X (SLUS-20184)
-- PCSX2: the launcher installs it, or uses the one you already have
+- PCSX2 v2.0 or later (needs the 'Enable 128MB RAM' option): the launcher installs it, or uses the one you already have
 - Gamepad (recommended)
 
 > Game ISO files are not included.
 
 - Windows 10 이상 (64비트)
 - 게임 ISO: 바이오하자드 코드: 베로니카 완전판 일본판(SLPM-65022) 또는 북미판(SLUS-20184)
-- PCSX2: 런처가 새로 설치하거나 이미 설치된 PCSX2를 사용합니다
+- PCSX2 v2.0 이상 ('Enable 128MB RAM' 옵션이 필요합니다): 런처가 새로 설치하거나 이미 설치된 PCSX2를 사용합니다
 - 게임패드 (권장)
 
 > 게임 ISO 파일은 포함하지 않습니다.
