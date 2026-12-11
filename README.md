@@ -6,7 +6,7 @@ Play the classic Resident Evil Code: Veronica like a modern RE Engine Resident E
 
 클래식 바이오하자드 시리즈인 코드: 베로니카를 현대적인 RE엔진 바이오하자드처럼 플레이해 보세요!
 
-**[⬇ Download the latest release / 최신 버전 내려받기](https://github.com/kxrn2012/veronica_reworked/releases/latest)** · [Mod page / 모드 페이지](https://kxrn2012.github.io/mods/#mod-veronica_reworked) · [Video / 소개 영상](https://www.youtube.com/watch?v=1zDqsBkGrHQ)
+**[⬇ Download the latest release / 최신 버전 내려받기](https://github.com/kxrn2012/veronica_reworked/releases/latest)** · [Mod page / 모드 페이지](https://kxrn.dev/#mod-veronica_reworked) · [Video / 소개 영상](https://www.youtube.com/watch?v=1zDqsBkGrHQ)
 
 > 🎮 **Playing with a gamepad is recommended.**<br>
 > 🎮 **게임패드로 플레이하는 것을 권장합니다.**
