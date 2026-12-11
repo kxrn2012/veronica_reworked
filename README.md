@@ -17,6 +17,10 @@ Veronica RE:Worked is a mod that lets you play the PS2 version of Resident Evil 
 
 Veronica RE:Worked는 PS2판 바이오하자드 코드: 베로니카 완전판을 PCSX2에서 숄더뷰 3인칭으로 플레이하게 해 주는 모드입니다. 원작의 CCTV뷰를 최신 바이오하자드 시리즈처럼 조작할 수 있게 됩니다. 원작의 맵 구조, 적 배치, 진행 흐름은 그대로 유지합니다.
 
+Always wanted to try Code: Veronica but gave up on the clunky tank controls and fixed cameras of classic Resident Evil? This is a great chance to finally experience the masterpiece with modern controls.
+
+코드: 베로니카를 해 보고 싶었지만 클래식 바이오하자드 특유의 불편한 조작감 때문에 엄두를 못 냈던 분들께, 명작을 현대적인 조작으로 즐겨 볼 좋은 기회입니다.
+
 ![Over-the-shoulder view / 숄더뷰 플레이 장면](images/01_main.jpg)
 
 Everything starts from a single launcher. Download one EXE and run it: it walks you through setting up PCSX2 and your controller, and Korean players can build a Korean version from a Japanese ISO. New versions are installed automatically when you start the game.
